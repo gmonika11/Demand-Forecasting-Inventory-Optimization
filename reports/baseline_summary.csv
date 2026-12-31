@@ -1,0 +1,5 @@
+split,model,n,mae,rmse
+validation,naive,28512,128.13301074,473.94730946
+validation,seasonal_naive_7,28512,67.29417776,266.72127643
+test,naive,28512,207.50578962,725.69138133
+test,seasonal_naive_7,28512,96.53539090,348.38174617
